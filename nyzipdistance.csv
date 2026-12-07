@@ -1,0 +1,812 @@
+ZIP,City,State,Distance to NYC (miles)
+08701,Lakewood,NJ,45.18
+11368,Corona,NY,8.42
+11385,Ridgewood,NY,6.12
+11208,Brooklyn,NY,7.47
+11236,Brooklyn,NY,7.48
+10467,Bronx,NY,13.23
+11373,Elmhurst,NY,6.91
+11226,Brooklyn,NY,5.27
+11207,Brooklyn,NY,6.57
+10025,New York,NY,6.22
+11214,Brooklyn,NY,7.86
+11234,Brooklyn,NY,8.83
+10314,Staten Island,NY,11.3
+11220,Brooklyn,NY,4.97
+11219,Brooklyn,NY,5.56
+11206,Brooklyn,NY,3.41
+11221,Brooklyn,NY,4.36
+10456,Bronx,NY,9.62
+11223,Brooklyn,NY,8.17
+11230,Brooklyn,NY,6.62
+10458,Bronx,NY,12.09
+11377,Woodside,NY,5.73
+11235,Brooklyn,NY,9.48
+11229,Brooklyn,NY,8.4
+11233,Brooklyn,NY,5.1
+10453,Bronx,NY,10.8
+11204,Brooklyn,NY,6.59
+10468,Bronx,NY,12.08
+11355,Flushing,NY,10.03
+11203,Brooklyn,NY,5.76
+10457,Bronx,NY,10.78
+10452,Bronx,NY,9.66
+10469,Bronx,NY,13.61
+10029,New York,NY,6.3
+11218,Brooklyn,NY,5.06
+11212,Brooklyn,NY,5.97
+10462,Bronx,NY,11.84
+10002,New York,NY,1.02
+10466,Bronx,NY,14.89
+11375,Forest Hills,NY,8.53
+11691,Far Rockaway,NY,14.93
+11215,Brooklyn,NY,3.61
+10463,Bronx,NY,13.36
+11209,Brooklyn,NY,6.42
+07055,Passaic,NJ,11.87
+11213,Brooklyn,NY,4.65
+11201,Brooklyn,NY,1.49
+07305,Jersey City,NJ,4.08
+10977,Spring Valley,NY,28.05
+11210,Brooklyn,NY,6.64
+11372,Jackson Heights,NY,6.95
+11432,Jamaica,NY,11.16
+10027,New York,NY,7.35
+10472,Bronx,NY,10.78
+07087,Union City,NJ,4.01
+11746,Huntington Station,NY,34.48
+11434,Jamaica,NY,12.29
+11211,Brooklyn,NY,3.14
+10312,Staten Island,NY,14.79
+11706,Bay Shore,NY,40.01
+11717,Brentwood,NY,39.76
+08753,Toms River,NJ,51.14
+10024,New York,NY,5.33
+10032,New York,NY,9.33
+11550,Hempstead,NY,20.21
+11216,Brooklyn,NY,3.7
+08854,Piscataway,NJ,26.6
+10701,Yonkers,NY,17.47
+10023,New York,NY,4.51
+07093,West New York,NJ,5.11
+11238,Brooklyn,NY,3.55
+07047,North Bergen,NJ,5.67
+07002,Bayonne,NJ,6.57
+11435,Jamaica,NY,10.31
+10460,Bronx,NY,11.17
+07111,Irvington,NJ,11.85
+10031,New York,NY,8.27
+11225,Brooklyn,NY,4.39
+10128,New York,NY,5.57
+10473,Bronx,NY,10.6
+08527,Jackson,NJ,45.75
+07728,Freehold,NJ,36.73
+08861,Perth Amboy,NJ,19.32
+08901,New Brunswick,NJ,27.83
+07083,Union,NJ,13.84
+07306,Jersey City,NJ,3.8
+08873,Somerset,NJ,31.35
+08831,Monroe Township,NJ,34.65
+11354,Flushing,NY,10.11
+10306,Staten Island,NY,11.57
+07470,Wayne,NJ,20.5
+07104,Newark,NJ,9.3
+10003,New York,NY,1.58
+07105,Newark,NJ,6.98
+11420,South Ozone Park,NY,10.23
+07030,Hoboken,NJ,2.52
+11758,Massapequa,NY,29.09
+10451,Bronx,NY,8.62
+07003,Bloomfield,NJ,11.59
+10016,New York,NY,2.67
+10461,Bronx,NY,12.66
+10459,Bronx,NY,9.79
+10011,New York,NY,2.02
+11205,Brooklyn,NY,2.28
+11419,South Richmond Hill,NY,9.73
+08816,East Brunswick,NJ,29.09
+07052,West Orange,NJ,14.44
+07302,Jersey City,NJ,2.07
+07304,Jersey City,NJ,3.7
+11237,Brooklyn,NY,4.49
+11224,Brooklyn,NY,9.46
+11374,Rego Park,NY,7.63
+07060,Plainfield,NJ,22.79
+11228,Brooklyn,NY,6.65
+10952,Monsey,NY,27.98
+10465,Bronx,NY,12.53
+11590,Westbury,NY,22.78
+07960,Morristown,NJ,26.23
+11413,Springfield Gardens,NY,13.67
+11757,Lindenhurst,NY,33.17
+08817,Edison,NJ,24.49
+07601,Hackensack,NJ,12.36
+10305,Staten Island,NY,8.86
+11772,Patchogue,NY,53.43
+10019,New York,NY,3.82
+11365,Fresh Meadows,NY,11.21
+11003,Elmont,NY,15.64
+07202,Elizabeth,NJ,11.79
+07036,Linden,NJ,13.63
+11520,Freeport,NY,22.58
+10028,New York,NY,5.19
+07726,Englishtown,NJ,34.55
+10304,Staten Island,NY,8.64
+07032,Kearny,NJ,6.59
+11357,Whitestone,NY,11.41
+11580,Valley Stream,NY,16.05
+10475,Bronx,NY,14.62
+11756,Levittown,NY,25.65
+08844,Hillsborough,NJ,37.98
+11421,Woodhaven,NY,7.83
+11217,Brooklyn,NY,2.52
+10801,New Rochelle,NY,18.3
+07307,Jersey City,NJ,3.7
+11249,Brooklyn,NY,2.25
+11412,Saint Albans,NY,12.98
+10573,Port Chester,NY,27.13
+11367,Flushing,NY,9.67
+08902,North Brunswick,NJ,31.35
+11743,Huntington,NY,32.44
+10455,Bronx,NY,8.7
+07107,Newark,NJ,10.04
+11801,Hicksville,NY,25.48
+07666,Teaneck,NJ,12.24
+11040,New Hyde Park,NY,17.23
+10021,New York,NY,4.63
+08857,Old Bridge,NJ,27.97
+08820,Edison,NJ,21.07
+11222,Brooklyn,NY,3.25
+07011,Clifton,NJ,13.64
+10705,Yonkers,NY,15.52
+11433,Jamaica,NY,11.53
+07731,Howell,NJ,40.24
+11231,Brooklyn,NY,2.54
+10583,Scarsdale,NY,22.07
+08724,Brick,NJ,43.39
+10454,Bronx,NY,7.94
+07712,Asbury Park,NJ,32.22
+11378,Maspeth,NY,5.08
+11379,Middle Village,NY,6.58
+10301,Staten Island,NY,7.51
+11105,Astoria,NY,6.93
+11704,West Babylon,NY,33.88
+11779,Ronkonkoma,NY,47.11
+11364,Oakland Gardens,NY,13.29
+08807,Bridgewater,NJ,33.25
+11106,Astoria,NY,5.16
+07024,Fort Lee,NJ,9.71
+11358,Flushing,NY,11.45
+07017,East Orange,NJ,11.29
+07109,Belleville,NJ,9.93
+10026,New York,NY,6.81
+11554,East Meadow,NY,23.34
+11418,Richmond Hill,NY,8.94
+10035,New York,NY,6.97
+07753,Neptune,NJ,34.8
+10550,Mount Vernon,NY,16.08
+11710,Bellmore,NY,24.94
+10309,Staten Island,NY,16.87
+07103,Newark,NJ,10.07
+08759,Manchester Township,NJ,55.08
+11101,Long Island City,NY,4.21
+11722,Central Islip,NY,42.65
+07501,Paterson,NJ,16.27
+11103,Astoria,NY,5.95
+07106,Newark,NJ,11.92
+07410,Fair Lawn,NJ,16.48
+10022,New York,NY,3.74
+11787,Smithtown,NY,42.72
+11566,Merrick,NY,23.93
+11422,Rosedale,NY,14.57
+11510,Baldwin,NY,21.29
+07050,Orange,NJ,12.57
+10704,Yonkers,NY,16.12
+07208,Elizabeth,NJ,11.78
+11735,Farmingdale,NY,30.04
+08723,Brick,NJ,46.88
+07026,Garfield,NJ,12.68
+11417,Ozone Park,NY,8.82
+07747,Matawan,NJ,24.41
+10030,New York,NY,8.0
+07740,Long Branch,NJ,28.82
+10014,New York,NY,1.47
+11731,East Northport,NY,37.5
+11530,Garden City,NY,19.37
+10956,New City,NY,30.6
+07039,Livingston,NJ,17.64
+11793,Wantagh,NY,26.38
+11423,Hollis,NY,12.45
+07090,Westfield,NJ,18.17
+08822,Flemington,NJ,46.96
+11414,Howard Beach,NY,9.25
+11369,East Elmhurst,NY,7.83
+07013,Clifton,NJ,13.89
+08757,Toms River,NJ,53.65
+10562,Ossining,NY,34.42
+07018,East Orange,NJ,11.49
+11561,Long Beach,NY,20.77
+11901,Riverhead,NY,72.55
+11361,Bayside,NY,12.7
+11727,Coram,NY,53.69
+11572,Oceanside,NY,20.13
+07110,Nutley,NJ,10.8
+07065,Rahway,NJ,16.13
+07054,Parsippany,NJ,22.96
+11050,Port Washington,NY,18.61
+11763,Medford,NY,54.12
+11803,Plainview,NY,28.29
+07631,Englewood,NJ,12.47
+11001,Floral Park,NY,15.81
+11232,Brooklyn,NY,3.86
+11720,Centereach,NY,49.54
+11725,Commack,NY,38.95
+10308,Staten Island,NY,13.43
+10065,New York,NY,4.23
+07201,Elizabeth,NJ,9.36
+10598,Yorktown Heights,NY,40.91
+10013,New York,NY,0.5
+08005,Barnegat,NJ,68.04
+11102,Astoria,NY,5.83
+10075,New York,NY,4.93
+07748,Middletown,NJ,22.69
+07621,Bergenfield,NJ,14.57
+11570,Rockville Centre,NY,19.52
+10303,Staten Island,NY,10.2
+07108,Newark,NJ,10.2
+11429,Queens Village,NY,14.02
+11701,Amityville,NY,31.14
+07042,Montclair,NJ,13.1
+07920,Basking Ridge,NJ,28.8
+11416,Ozone Park,NY,8.42
+10710,Yonkers,NY,19.44
+08755,Toms River,NJ,49.93
+11967,Shirley,NY,59.45
+11542,Glen Cove,NY,22.55
+07675,Westwood,NJ,20.48
+07801,Dover,NJ,32.05
+07112,Newark,NJ,10.77
+11553,Uniondale,NY,21.67
+07206,Elizabethport,NJ,10.21
+11741,Holbrook,NY,49.29
+11729,Deer Park,NY,35.99
+07652,Paramus,NJ,16.44
+07006,Caldwell,NJ,17.34
+10541,Mahopac,NY,47.88
+11552,West Hempstead,NY,18.67
+07860,Newton,NJ,48.42
+11791,Syosset,NY,27.51
+07424,Little Falls,NJ,15.77
+07869,Randolph,NJ,31.43
+07450,Ridgewood,NJ,19.43
+07644,Lodi,NJ,12.1
+10901,Suffern,NY,30.54
+11795,West Islip,NY,37.07
+07430,Mahwah,NJ,27.15
+11104,Sunnyside,NY,4.99
+11010,Franklin Square,NY,17.35
+11356,College Point,NY,9.95
+11784,Selden,NY,51.55
+07010,Cliffside Park,NJ,7.62
+07076,Scotch Plains,NJ,20.05
+10954,Nanuet,NY,26.73
+08742,Point Pleasant Beach,NJ,43.77
+07008,Carteret,NJ,14.63
+10310,Staten Island,NY,8.02
+07040,Maplewood,NJ,13.96
+11427,Queens Village,NY,13.69
+07080,South Plainfield,NJ,23.49
+08050,Manahawkin,NJ,70.92
+07701,Red Bank,NJ,24.64
+08087,Tuckerton,NJ,78.88
+07508,Haledon,NJ,19.12
+07522,Paterson,NJ,17.18
+10566,Peekskill,NY,40.09
+07016,Cranford,NJ,16.06
+10012,New York,NY,0.98
+07901,Summit,NJ,18.86
+11714,Bethpage,NY,27.3
+10471,Bronx,NY,13.94
+08876,Somerville,NJ,36.79
+11563,Lynbrook,NY,17.81
+11776,Port Jefferson Station,NY,52.1
+10512,Carmel,NY,53.1
+11762,Massapequa Park,NY,29.35
+07724,Eatontown,NJ,28.89
+11370,East Elmhurst,NY,7.56
+07071,Lyndhurst,NJ,7.94
+11581,Valley Stream,NY,15.75
+10708,Bronxville,NY,18.03
+07203,Roselle,NJ,13.94
+11428,Queens Village,NY,13.83
+11426,Bellerose,NY,14.94
+10552,Mount Vernon,NY,17.38
+11694,Rockaway Park,NY,12.5
+07205,Hillside,NJ,11.71
+07094,Secaucus,NJ,5.66
+11783,Seaford,NY,27.1
+08879,South Amboy,NJ,22.24
+11501,Mineola,NY,19.34
+10703,Yonkers,NY,18.13
+11436,Jamaica,NY,11.26
+07866,Rockaway,NJ,30.11
+08721,Bayville,NJ,56.46
+07950,Morris Plains,NJ,26.58
+07407,Elmwood Park,NJ,14.55
+11692,Arverne,NY,13.91
+10567,Cortlandt Manor,NY,40.24
+08731,Forked River,NJ,60.88
+11768,Northport,NY,38.09
+11726,Copiague,NY,32.06
+11411,Cambria Heights,NY,14.19
+07719,Belmar,NJ,37.76
+10605,White Plains,NY,24.62
+07871,Sparta,NJ,39.85
+11790,Stony Brook,NY,47.85
+08859,Parlin,NJ,23.5
+07650,Palisades Park,NJ,9.3
+11937,East Hampton,NY,96.27
+07503,Paterson,NJ,14.92
+07751,Morganville,NJ,27.63
+11360,Bayside,NY,12.64
+08837,Edison,NJ,22.45
+07029,Harrison,NJ,8.03
+10509,Brewster,NY,52.87
+10543,Mamaroneck,NY,21.76
+07746,Marlboro,NJ,30.22
+07506,Hawthorne,NJ,18.71
+11747,Melville,NY,31.62
+11021,Great Neck,NY,15.37
+07735,Keyport,NJ,21.43
+07514,Paterson,NJ,16.41
+11415,Kew Gardens,NY,9.33
+08536,Plainsboro,NJ,40.12
+11362,Little Neck,NY,14.5
+07067,Colonia,NJ,18.19
+11738,Farmingville,NY,51.4
+07001,Avenel,NJ,16.47
+08872,Sayreville,NJ,24.51
+07928,Chatham,NJ,21.38
+10591,Tarrytown,NY,26.99
+07070,Rutherford,NJ,9.08
+07405,Butler,NJ,27.31
+07079,South Orange,NJ,13.54
+07095,Woodbridge,NJ,18.41
+07461,Sussex,NJ,48.15
+10302,Staten Island,NY,8.94
+08830,Iselin,NJ,19.08
+07628,Dumont,NJ,16.08
+11798,Wyandanch,NY,33.15
+11575,Roosevelt,NY,22.15
+10603,White Plains,NY,26.34
+11703,North Babylon,NY,35.67
+08852,Monmouth Junction,NJ,36.02
+11030,Manhasset,NY,17.51
+07733,Holmdel,NJ,24.81
+11754,Kings Park,NY,41.48
+07834,Denville,NJ,27.9
+11733,East Setauket,NY,49.58
+07940,Madison,NJ,21.86
+08840,Metuchen,NJ,21.87
+07081,Springfield,NJ,16.76
+07730,Hazlet,NJ,21.69
+07502,Paterson,NJ,17.33
+07646,New Milford,NJ,15.28
+11780,Saint James,NY,45.47
+07481,Wyckoff,NJ,21.5
+11950,Mastic,NY,60.98
+07005,Boonton,NJ,26.11
+10805,New Rochelle,NY,17.31
+11788,Hauppauge,NY,42.12
+10549,Mount Kisco,NY,36.8
+11239,Brooklyn,NY,8.38
+10580,Rye,NY,24.61
+07031,North Arlington,NJ,8.18
+08882,South River,NJ,26.89
+07059,Warren,NJ,27.23
+10804,New Rochelle,NY,19.96
+18337,Milford,PA,62.35
+07828,Budd Lake,NJ,40.82
+10470,Bronx,NY,14.57
+11782,Sayville,NY,48.5
+10965,Pearl River,NY,24.11
+10538,Larchmont,NY,20.26
+11953,Middle Island,NY,56.48
+08904,Highland Park,NJ,26.57
+11004,Glen Oaks,NY,15.59
+07066,Clark,NJ,17.32
+07670,Tenafly,NJ,14.42
+07480,West Milford,NJ,32.34
+10606,White Plains,NY,24.43
+11751,Islip,NY,41.48
+07022,Fairview,NJ,7.29
+08812,Dunellen,NJ,26.03
+07114,Newark,NJ,8.44
+07446,Ramsey,NJ,25.03
+08846,Middlesex,NJ,27.66
+11767,Nesconset,NY,45.94
+07078,Short Hills,NJ,16.96
+07063,Plainfield,NJ,24.24
+11693,Far Rockaway,NY,12.77
+07663,Saddle Brook,NJ,13.97
+07044,Verona,NJ,14.9
+11946,Hampton Bays,NY,78.34
+07062,Plainfield,NJ,21.59
+11702,Babylon,NY,35.24
+07524,Paterson,NJ,17.09
+07204,Roselle Park,NJ,14.04
+11366,Fresh Meadows,NY,11.88
+07086,Weehawken,NJ,3.83
+10528,Harrison,NY,23.56
+11742,Holtsville,NY,50.9
+08805,Bound Brook,NJ,29.54
+08863,Fords,NJ,20.12
+07012,Clifton,NJ,12.27
+07853,Long Valley,NJ,41.01
+10514,Chappaqua,NY,34.11
+10530,Hartsdale,NY,23.81
+11576,Roslyn,NY,19.68
+07974,New Providence,NJ,20.83
+10803,Pelham,NY,16.62
+11949,Manorville,NY,63.91
+07836,Flanders,NJ,37.57
+07102,Newark,NJ,8.91
+07043,Montclair,NJ,13.63
+07009,Cedar Grove,NJ,15.31
+10604,West Harrison,NY,27.74
+08824,Kendall Park,NJ,35.13
+11730,East Islip,NY,43.03
+10553,Mount Vernon,NY,16.61
+07504,Paterson,NJ,15.47
+11753,Jericho,NY,24.91
+07660,Ridgefield Park,NJ,9.81
+10307,Staten Island,NY,18.81
+07436,Oakland,NJ,25.2
+11598,Woodmere,NY,16.41
+07922,Berkeley Heights,NJ,22.26
+10570,Pleasantville,NY,30.88
+11778,Rocky Point,NY,58.43
+08736,Manasquan,NJ,41.07
+10980,Stony Point,NY,35.94
+11755,Lake Grove,NY,47.56
+07885,Wharton,NJ,33.46
+07604,Hasbrouck Heights,NJ,10.89
+11961,Ridge,NY,60.11
+07452,Glen Rock,NJ,18.18
+07932,Florham Park,NJ,20.71
+07513,Paterson,NJ,15.27
+08502,Belle Mead,NJ,38.78
+07661,River Edge,NJ,14.9
+18428,Hawley,PA,76.49
+11764,Miller Place,NY,56.04
+11577,Roslyn Heights,NY,19.81
+07458,Saddle River,NJ,23.5
+07456,Ringwood,NJ,30.61
+11766,Mount Sinai,NY,53.99
+07643,Little Ferry,NJ,9.39
+11545,Glen Head,NY,23.22
+07057,Wallington,NJ,11.07
+10536,Katonah,NY,41.87
+07035,Lincoln Park,NJ,21.42
+07734,Keansburg,NJ,19.83
+07657,Ridgefield,NJ,8.2
+10970,Pomona,NY,32.79
+07821,Andover,NJ,42.51
+11740,Greenlawn,NY,35.34
+07442,Pompton Lakes,NJ,24.79
+07417,Franklin Lakes,NJ,23.01
+07512,Totowa,NJ,17.35
+11771,Oyster Bay,NY,27.26
+08835,Manville,NJ,32.77
+10520,Croton On Hudson,NY,35.84
+10707,Tuckahoe,NY,19.56
+08722,Beachwood,NJ,55.16
+07843,Hopatcong,NJ,37.59
+11968,Southampton,NY,83.91
+08512,Cranbury,NJ,38.42
+11596,Williston Park,NY,19.32
+11716,Bohemia,NY,46.18
+07936,East Hanover,NJ,20.12
+07045,Montville,NJ,23.18
+07722,Colts Neck,NJ,30.58
+07438,Oak Ridge,NJ,34.62
+07642,Hillsdale,NJ,20.45
+07607,Maywood,NJ,13.45
+07444,Pompton Plains,NJ,23.63
+11518,East Rockaway,NY,18.51
+07034,Lake Hiawatha,NJ,22.69
+07463,Waldwick,NJ,21.69
+10522,Dobbs Ferry,NY,21.97
+07419,Hamburg,NJ,42.41
+10960,Nyack,NY,26.32
+07876,Succasunna,NJ,35.37
+11023,Great Neck,NY,15.5
+07945,Mendham,NJ,31.41
+08833,Lebanon,NJ,42.9
+07073,East Rutherford,NJ,8.37
+11797,Woodbury,NY,28.96
+07075,Wood Ridge,NJ,10.45
+10989,Valley Cottage,NY,28.7
+10523,Elmsford,NY,25.91
+10595,Valhalla,NY,28.35
+07605,Leonia,NJ,10.45
+10927,Haverstraw,NY,33.21
+11777,Port Jefferson,NY,51.91
+07676,Township Of Washington,NJ,19.28
+07020,Edgewater,NJ,7.85
+10510,Briarcliff Manor,NY,30.95
+10709,Eastchester,NY,19.56
+07874,Stanhope,NJ,39.71
+07760,Rumson,NJ,23.65
+07626,Cresskill,NJ,15.92
+10994,West Nyack,NY,26.6
+11096,Inwood,NY,14.69
+07656,Park Ridge,NJ,22.36
+07603,Bogota,NJ,11.28
+11713,Bellport,NY,55.85
+18324,Bushkill,PA,59.94
+07981,Whippany,NJ,22.99
+11559,Lawrence,NY,16.85
+11516,Cedarhurst,NY,15.84
+11557,Hewlett,NY,17.26
+11792,Wading River,NY,63.59
+10547,Mohegan Lake,NY,42.21
+11565,Malverne,NY,17.7
+11752,Islip Terrace,NY,43.69
+07624,Closter,NJ,18.16
+12563,Patterson,NY,58.19
+07764,West Long Branch,NJ,29.34
+10579,Putnam Valley,NY,48.08
+11769,Oakdale,NY,45.94
+10706,Hastings On Hudson,NY,20.47
+08884,Spotswood,NJ,29.88
+10589,Somers,NY,45.77
+08810,Dayton,NJ,34.95
+07645,Montvale,NJ,23.61
+08889,Whitehouse Station,NJ,40.15
+07033,Kenilworth,NJ,15.02
+11933,Calverton,NY,67.05
+07849,Lake Hopatcong,NJ,36.21
+08869,Raritan,NJ,34.76
+10504,Armonk,NY,32.84
+08801,Annandale,NJ,46.52
+07028,Glen Ridge,NJ,12.15
+07762,Spring Lake,NJ,38.71
+11705,Bayport,NY,49.86
+07930,Chester,NJ,35.94
+07421,Hewitt,NJ,36.03
+07630,Emerson,NJ,18.13
+11934,Center Moriches,NY,63.72
+08850,Milltown,NJ,29.2
+07924,Bernardsville,NJ,30.57
+07716,Atlantic Highlands,NJ,21.5
+08558,Skillman,NJ,41.99
+08823,Franklin Park,NJ,34.71
+10923,Garnerville,NY,33.85
+08848,Milford,NJ,57.71
+07649,Oradell,NJ,16.87
+07041,Millburn,NJ,15.45
+07023,Fanwood,NJ,20.5
+11363,Little Neck,NY,14.17
+08758,Waretown,NJ,64.72
+18328,Dingmans Ferry,PA,63.07
+07921,Bedminster,NJ,35.38
+11789,Sound Beach,NY,56.63
+11558,Island Park,NY,20.1
+07092,Mountainside,NJ,18.69
+08530,Lambertville,NJ,52.37
+07004,Fairfield,NJ,19.52
+07462,Vernon,NJ,41.99
+10920,Congers,NY,30.74
+07830,Califon,NJ,41.6
+11507,Albertson,NY,18.96
+11786,Shoreham,NY,60.58
+07465,Wanaque,NJ,27.87
+10533,Irvington,NY,23.82
+07432,Midland Park,NJ,20.75
+10962,Orangeburg,NY,23.32
+08533,New Egypt,NJ,54.21
+08008,Beach Haven,NJ,76.25
+07403,Bloomingdale,NJ,27.26
+07401,Allendale,NJ,23.12
+07069,Watchung,NJ,23.23
+11560,Locust Valley,NY,24.63
+11024,Great Neck,NY,15.56
+07072,Carlstadt,NJ,8.26
+07738,Lincroft,NJ,26.6
+10590,South Salem,NY,44.69
+07850,Landing,NJ,36.82
+10502,Ardsley,NY,22.35
+07727,Farmingdale,NJ,36.09
+11721,Centerport,NY,35.53
+08734,Lanoka Harbor,NJ,59.3
+07755,Oakhurst,NJ,31.06
+08501,Allentown,NJ,47.78
+10607,White Plains,NY,24.74
+08809,Clinton,NJ,48.35
+07704,Fair Haven,NJ,24.32
+10507,Bedford Hills,NY,39.33
+08551,Ringoes,NJ,47.49
+07739,Little Silver,NJ,26.1
+11963,Sag Harbor,NY,90.17
+07082,Towaco,NJ,23.08
+07677,Woodcliff Lake,NJ,21.78
+07068,Roseland,NJ,17.51
+07648,Norwood,NJ,19.6
+07757,Oceanport,NJ,27.44
+11980,Yaphank,NY,57.32
+08826,Glen Gardner,NJ,47.1
+10516,Cold Spring,NY,51.46
+07662,Rochelle Park,NJ,13.95
+08559,Stockton,NJ,54.1
+10560,North Salem,NY,47.73
+07416,Franklin,NJ,40.93
+07931,Far Hills,NJ,34.11
+11020,Great Neck,NY,15.86
+10983,Tappan,NY,21.95
+08510,Millstone Township,NJ,42.39
+07647,Northvale,NJ,20.58
+10506,Bedford,NY,38.19
+07702,Shrewsbury,NJ,26.95
+07856,Mount Arlington,NJ,35.77
+07058,Pine Brook,NJ,20.59
+11514,Carle Place,NY,20.74
+08535,Millstone Township,NJ,40.03
+08827,Hampton,NJ,50.78
+10576,Pound Ridge,NY,41.31
+07718,Belford,NJ,20.62
+10532,Hawthorne,NY,28.74
+08853,Neshanic Station,NJ,40.66
+07826,Branchville,NJ,51.98
+07420,Haskell,NJ,26.81
+07440,Pequannock,NJ,22.09
+07732,Highlands,NJ,19.47
+07627,Demarest,NJ,16.93
+11804,Old Bethpage,NY,28.91
+08867,Pittstown,NJ,51.31
+08514,Cream Ridge,NJ,47.71
+08730,Brielle,NJ,42.12
+10577,Purchase,NY,27.15
+08825,Frenchtown,NJ,55.11
+11940,East Moriches,NY,65.72
+11971,Southold,NY,85.93
+07064,Port Reading,NJ,16.06
+08880,South Bound Brook,NJ,29.49
+10594,Thornwood,NY,30.43
+07640,Harrington Park,NJ,19.19
+11579,Sea Cliff,NY,20.99
+11568,Old Westbury,NY,22.0
+10913,Blauvelt,NY,24.71
+07632,Englewood Cliffs,NJ,12.11
+11715,Blue Point,NY,50.89
+11942,East Quogue,NY,75.32
+07046,Mountain Lakes,NJ,25.85
+07014,Clifton,NJ,10.64
+07027,Garwood,NJ,17.15
+10464,Bronx,NY,15.2
+07460,Stockholm,NJ,37.48
+07422,Highland Lakes,NJ,39.48
+08836,Martinsville,NJ,29.84
+11954,Montauk,NY,109.73
+11796,West Sayville,NY,47.46
+07423,Ho Ho Kus,NJ,20.41
+07720,Bradley Beach,NJ,35.31
+11944,Greenport,NY,89.39
+07721,Cliffwood,NJ,22.63
+10993,West Haverstraw,NY,34.4
+10524,Garrison,NY,45.67
+07457,Riverdale,NJ,25.08
+07827,Montague,NJ,55.36
+08735,Lavallette,NJ,50.59
+07803,Mine Hill,NJ,33.11
+07848,Lafayette,NJ,44.48
+07927,Cedar Knolls,NJ,24.64
+08802,Asbury,NJ,53.44
+07758,Port Monmouth,NJ,20.13
+07088,Vauxhall,NJ,14.55
+11978,Westhampton Beach,NY,71.58
+18336,Matamoras,PA,59.56
+08741,Pine Beach,NJ,54.32
+11724,Cold Spring Harbor,NY,30.79
+08751,Seaside Heights,NJ,52.85
+08750,Sea Girt,NJ,40.05
+11952,Mattituck,NY,78.91
+08829,High Bridge,NJ,46.63
+11749,Islandia,NY,44.19
+08804,Bloomsbury,NJ,57.49
+18426,Greentown,PA,76.91
+11709,Bayville,NY,26.89
+18458,Shohola,PA,67.6
+08092,West Creek,NJ,74.59
+07946,Millington,NJ,26.59
+07857,Netcong,NJ,38.47
+07077,Sewaren,NJ,17.04
+11977,Westhampton,NY,69.87
+10974,Sloatsburg,NY,32.24
+11732,East Norwich,NY,26.02
+07641,Haworth,NJ,17.24
+11718,Brightwaters,NY,38.87
+10548,Montrose,NY,37.02
+07750,Monmouth Beach,NJ,26.03
+07756,Ocean Grove,NJ,34.61
+11719,Brookhaven,NY,57.46
+11976,Water Mill,NY,88.02
+07933,Gillette,NJ,24.17
+10984,Thiells,NY,34.31
+18405,Beach Lake,PA,83.37
+18445,Newfoundland,PA,80.68
+10588,Shrub Oak,NY,43.81
+07852,Ledgewood,NJ,36.45
+08733,Lakehurst,NJ,51.19
+11955,Moriches,NY,62.26
+11935,Cutchogue,NY,82.01
+11941,Eastport,NY,67.64
+07980,Stirling,NJ,25.72
+07435,Newfoundland,NJ,32.2
+08752,Seaside Park,NJ,59.64
+10537,Lake Peekskill,NY,43.64
+07737,Leonardo,NJ,21.18
+08828,Helmetta,NJ,31.9
+07021,Essex Fells,NJ,16.36
+07439,Ogdensburg,NJ,39.83
+10986,Tomkins Cove,NY,39.14
+10511,Buchanan,NY,38.15
+11964,Shelter Island,NY,91.49
+07865,Port Murray,NJ,47.0
+07074,Moonachie,NJ,9.1
+08732,Island Heights,NJ,53.77
+07606,South Hackensack,NJ,10.3
+11739,Great River,NY,44.16
+07717,Avon By The Sea,NJ,36.04
+07418,Glenwood,NJ,44.17
+07847,Kenvil,NJ,34.44
+08740,Ocean Gate,NJ,54.46
+10968,Piermont,NY,23.05
+07711,Allenhurst,NJ,32.81
+11547,Glenwood Landing,NY,20.52
+08738,Mantoloking,NJ,47.89
+07934,Gladstone,NJ,35.38
+10526,Goldens Bridge,NY,43.98
+10964,Palisades,NY,21.52
+10976,Sparkill,NY,22.22
+10527,Granite Springs,NY,43.76
+11569,Point Lookout,NY,23.86
+11939,East Marion,NY,91.44
+18435,Lackawaxen,PA,74.93
+10597,Waccabuc,NY,45.48
+07723,Deal,NJ,31.97
+08887,Three Bridges,NJ,43.39
+11957,Orient,NY,95.91
+10931,Hillburn,NY,29.92
+18425,Greeley,PA,72.16
+11509,Atlantic Beach,NY,16.88
+07935,Green Village,NJ,23.46
+11548,Greenvale,NY,21.89
+18464,Tafton,PA,77.44
+07822,Augusta,NJ,46.92
+18371,Tamiment,PA,61.98
+08720,Allenwood,NJ,39.94
+11960,Remsenburg,NY,68.35
+10501,Amawalk,NY,42.25
+08555,Roosevelt,NJ,41.91
+10596,Verplanck,NY,37.58
+18451,Paupack,PA,79.04
+11765,Mill Neck,NY,26.17
+11958,Peconic,NY,83.75
+07620,Alpine,NJ,17.77
+10578,Purdys,NY,45.29
+08553,Rocky Hill,NJ,39.7
+10546,Millwood,NY,34.99
+11932,Bridgehampton,NY,90.18
+07976,New Vernon,NJ,24.69
+11965,Shelter Island Heights,NY,90.46
+07878,Mount Tabor,NJ,27.03
+11930,Amagansett,NY,101.17
+10505,Baldwin Place,NY,45.51
+11948,Laurel,NY,77.69
+11959,Quogue,NY,73.5
+11962,Sagaponack,NY,91.88
+11972,Speonk,NY,68.75
+08006,Barnegat Light,NJ,66.54
+11975,Wainscott,NY,93.22
+11770,Ocean Beach,NY,45.52
